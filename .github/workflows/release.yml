@@ -20,7 +20,7 @@ jobs:
       - name: Build ZIPs (folder as top level)
         run: |
           mkdir -p dist
-          cp curated-skills.md skills/kenalan-dulu/references/curated-skills.md
+          cp curated-skills.md skills/intro-bang-ai/references/curated-skills.md
           cd skills
           for d in */; do
             name="${d%/}"

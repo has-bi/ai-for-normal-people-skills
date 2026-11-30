@@ -1,8 +1,8 @@
 # AI for Normal People - Skills
 
-Kumpulan skill pendamping seri tulisan **AI for Normal People**. Skill pertama: **kenalan-dulu**, yang menuntun kamu setup Claude lewat ngobrol santai.
+Kumpulan skill pendamping seri tulisan **AI for Normal People**. Skill pertama: **intro-bang-ai**, yang menuntun kamu setup Claude lewat ngobrol santai.
 
-## Apa yang dilakukan `kenalan-dulu`?
+## Apa yang dilakukan `intro-bang-ai`?
 
 Claude akan bertanya beberapa hal tentang kamu (satu per satu, dengan pilihan jawaban), lalu membantu:
 
@@ -18,9 +18,9 @@ Waktu yang dibutuhkan sekitar 10-15 menit.
 
 1. **Nyalakan code execution.** Buka **Settings > Capabilities**, nyalakan **Code execution and file creation** (di beberapa versi namanya *Create and edit files*).
    <!-- screenshot -->
-2. **Download skill-nya.** Buka halaman [Releases](../../releases/latest), download `kenalan-dulu.zip`. Jangan di-unzip.
+2. **Download skill-nya.** Buka halaman [Releases](../../releases/latest), download `intro-bang-ai.zip`. Jangan di-unzip.
    <!-- screenshot -->
-3. **Upload ke Claude.** Buka **Customize > Skills**, klik **+**, pilih **Upload a skill**, lalu pilih `kenalan-dulu.zip`.
+3. **Upload ke Claude.** Buka **Customize > Skills**, klik **+**, pilih **Upload a skill**, lalu pilih `intro-bang-ai.zip`.
    <!-- screenshot -->
 4. **Pastikan toggle-nya menyala**, lalu buka chat baru dan ketik:
 
@@ -36,7 +36,7 @@ npx skills add has-bi/ai-for-normal-people-skills
 
 ## Daftar skill kurasi
 
-[`curated-skills.md`](curated-skills.md) berisi skill dari komunitas yang sudah dicek. Skill `kenalan-dulu` membaca daftar ini saat mencarikan skill untukmu.
+[`curated-skills.md`](curated-skills.md) berisi skill dari komunitas yang sudah dicek. Skill `intro-bang-ai` membaca daftar ini saat mencarikan skill untukmu.
 
 ## Kredit
 

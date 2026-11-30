@@ -1,5 +1,5 @@
 ---
-name: kenalan-dulu
+name: intro-bang-ai
 description: Setup Claude buat pemula lewat ngobrol santai - kenalan, bikin Instructions, isi memory, pilih connectors, cari skill. Pakai saat user bilang "kenalan sama Claude" atau "setup Claude-ku".
 ---
 
