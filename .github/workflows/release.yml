@@ -1,0 +1,34 @@
+name: Package skills
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Validate skills
+        run: python3 scripts/validate.py
+
+      - name: Build ZIPs (folder as top level)
+        run: |
+          mkdir -p dist
+          cp curated-skills.md skills/kenalan-claude/references/curated-skills.md
+          cd skills
+          for d in */; do
+            name="${d%/}"
+            zip -r "../dist/${name}.zip" "$name" -x "*.DS_Store"
+          done
+
+      - name: Publish release
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: dist/*.zip
