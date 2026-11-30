@@ -26,6 +26,7 @@ Pakai web search dengan kata kunci seperti `<kebutuhan> SKILL.md github claude s
 |---|---|
 | Relevan | Menyelesaikan kebutuhan user, bukan cuma mirip judulnya |
 | Untuk pengguna chat | Tidak butuh terminal, coding, atau Claude Code |
+| Nama | Tidak mengandung kata "claude" atau "anthropic" (ditolak saat upload). Kalau ada, tandai "perlu dirapikan" |
 | Description | Maksimal 200 karakter (batas upload di Claude.ai). Kalau lebih, tandai "perlu dirapikan" |
 | Isi | Tidak ada script yang mengirim data ke luar, meminta password, atau menyuruh mengabaikan aturan |
 | Sumber | Repo publik, pemiliknya jelas, ada lisensi |
@@ -49,4 +50,4 @@ Untuk tiap skill:
 **Di Claude Code atau agent terminal lain:**
 `npx skills add <owner>/<repo>`
 
-Kalau skill-nya "perlu dirapikan" dan di sesi ini kamu bisa membuat file, tawarkan untuk membuat versi rapi (description dipendekkan, isi lain tidak diubah) dan memberikan ZIP-nya ke user.
+Kalau skill-nya "perlu dirapikan" dan di sesi ini kamu bisa membuat file, tawarkan untuk membuat versi rapi (nama diganti atau description dipendekkan, isi lain tidak diubah) dan memberikan ZIP-nya ke user.

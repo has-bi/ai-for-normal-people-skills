@@ -1,6 +1,6 @@
 # Daftar skill kurasi - AI for Normal People
 
-Daftar ini dibaca oleh skill `kenalan-claude` saat mencari skill untuk pembaca. Setiap skill di sini sudah dicek: cocok untuk pengguna Claude di web/desktop, tanpa script mencurigakan, dan description maksimal 200 karakter.
+Daftar ini dibaca oleh skill `kenalan-dulu` saat mencari skill untuk pembaca. Setiap skill di sini sudah dicek: cocok untuk pengguna Claude di web/desktop, tanpa script mencurigakan, dan description maksimal 200 karakter.
 
 Format tiap baris: `nama | untuk kebutuhan apa | link folder | catatan`
 

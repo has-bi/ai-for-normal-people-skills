@@ -1,13 +1,15 @@
 """Check every skill folder before packaging.
 
 Rules (Claude.ai upload): SKILL.md exists, frontmatter has name + description,
-name matches folder, description <= 200 characters.
+name matches folder, name has no reserved word (claude, anthropic),
+description <= 200 characters.
 """
 import pathlib
 import re
 import sys
 
 MAX_DESC = 200
+RESERVED = ("claude", "anthropic")
 root = pathlib.Path(__file__).resolve().parent.parent / "skills"
 errors = []
 
@@ -28,6 +30,9 @@ for folder in sorted(p for p in root.iterdir() if p.is_dir()):
     desc = fields.get("description", "").strip()
     if name != folder.name:
         errors.append(f"{folder.name}: name '{name}' does not match folder")
+    for word in RESERVED:
+        if word in name.lower():
+            errors.append(f"{folder.name}: name contains reserved word '{word}'")
     if not desc:
         errors.append(f"{folder.name}: description missing")
     elif len(desc) > MAX_DESC:
