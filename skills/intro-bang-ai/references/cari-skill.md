@@ -13,7 +13,7 @@ Coba ambil daftar terbaru:
 
 Kalau gagal (tidak ada akses web, link error), pakai `curated-skills.md` di folder referensi ini.
 
-Cari yang cocok dengan kebutuhan user di daftar itu dulu.
+Cari yang cocok dengan kebutuhan user di daftar itu dulu. Ikuti catatan di tiap baris: jangan rekomendasikan yang bertanda "khusus Claude Code" ke pengguna web/desktop. Situs di bagian "Referensi (bukan skill)" boleh disarankan sebagai link rujukan, bukan untuk di-install.
 
 ### 3. Cari lebih luas di GitHub (hanya kalau daftar kurasi tidak cukup)
 Pakai web search dengan kata kunci seperti `<kebutuhan> SKILL.md github claude skill`. Buka SKILL.md kandidat untuk dibaca.
